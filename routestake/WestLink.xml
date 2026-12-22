@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LandXML xmlns="http://www.landxml.org/schema/LandXML-1.2" version="1.2" date="2026-12-20" time="12:00:00">
+<Units><Metric linearUnit="meter" areaUnit="squareMeter" volumeUnit="cubicMeter" temperatureUnit="celsius" pressureUnit="milliBars"/></Units>
+<CoordinateSystem name="OSGB36 / British National Grid" epsgCode="27700"/>
+<CgPoints><CgPoint name="CP1">175500 503300 10</CgPoint><CgPoint name="CP2">175600 503300 12</CgPoint></CgPoints>
+<Alignments name="Check">
+<Alignment name="Loop A" staStart="1000" length="357.07963268">
+<CoordGeom>
+<Line length="100"><Start>175500 503300</Start><End>175600 503300</End></Line>
+<Curve rot="cw" radius="100" length="157.07963268"><Start>175600 503300</Start><Center>175600 503400</Center><End>175700 503400</End></Curve>
+<Line><Start>175700 503400</Start><End>175700 503500</End></Line>
+</CoordGeom>
+<Profile name="Levels"><ProfAlign name="Design"><PVI>1000 10</PVI><ParaCurve length="40">1100 12</ParaCurve><PVI>1200 10</PVI><PVI>1357.07963268 14</PVI></ProfAlign><ProfSurf name="Ground"><PntList2D>1000 9 1100 10 1200 11 1357.07963268 15</PntList2D></ProfSurf></Profile>
+<CrossSects><CrossSect sta="1050"><CrossSectSurf name="Design"><PntList2D>-10 10 0 11 10 10</PntList2D></CrossSectSurf></CrossSect></CrossSects>
+</Alignment>
+<Alignment name="Link B" staStart="0" length="20"><CoordGeom><Line><Start>175500 503300</Start><End>175500 503320</End></Line></CoordGeom></Alignment>
+</Alignments>
+<Surfaces><Surface name="EG"><Definition surfType="TIN"><Pnts><P id="1">175500 503300 10</P><P id="2">175600 503300 12</P><P id="3">175500 503400 11</P></Pnts><Faces><F>1 2 3</F></Faces></Definition></Surface></Surfaces>
+</LandXML>
